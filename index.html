@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-publication-status="prepared">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="description" content="سياسة خصوصية رصيد: البيانات المحلية، النسخ المشفرة، الأذونات، المشاركة وحذف البيانات.">
+  <title>سياسة الخصوصية — رصيد</title>
+  <style>
+    :root{color-scheme:light;--ink:#382419;--muted:#735c4e;--paper:#fffaf2;--line:#dbc8b5;--accent:#622800}
+    *{box-sizing:border-box}html{scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.95 system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+    a{color:var(--accent);text-underline-offset:.25em}a:focus-visible{outline:3px solid #9f6500;outline-offset:4px}header,main,footer{width:min(100% - 2rem,56rem);margin-inline:auto}
+    header{padding-block:2rem 1rem;border-bottom:1px solid var(--line)}.brand{font-size:1.7rem;font-weight:800;color:var(--accent);margin:0}h1{font-size:clamp(1.8rem,5vw,2.6rem);line-height:1.5;margin:.4rem 0}h2{font-size:1.35rem;line-height:1.7;margin-block:0 .6rem}p{margin-block:.5rem 1rem}.muted,footer{color:var(--muted)}
+    .draft{border:1px solid #b8873d;border-inline-start:5px solid #9f6500;border-radius:.5rem;background:#fff1d4;padding:1rem;margin-block:1.5rem}.summary{font-size:1.15rem}nav{padding:1rem 0}nav ul{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;list-style:none;padding:0;margin:0}section{padding-block:1.5rem;border-bottom:1px solid var(--line)}ul{padding-inline-start:1.5rem}li{margin-block:.4rem}strong{font-weight:750}.definitions{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem}.definitions article{background:#fff;border:1px solid var(--line);border-radius:.6rem;padding:1rem}.definitions h3{font-size:1.05rem;margin:0}.definitions p{margin-bottom:0}footer{padding-block:1.5rem 2rem;font-size:.95rem;overflow-wrap:anywhere}
+    @media(max-width:40rem){.definitions{grid-template-columns:1fr}body{font-size:1rem}header{padding-top:1.25rem}nav ul{display:block}nav li{margin-block:.5rem}}
+    @media print{body{background:white;color:black}nav{display:none}header,main,footer{width:100%}.definitions{display:block}.definitions article{break-inside:avoid;margin-block:.6rem}section{break-inside:auto}}
+  </style>
+</head>
+<body>
+  <header>
+    <p class="brand">رصيد</p>
+    <h1>سياسة الخصوصية</h1>
+    <p class="muted">آخر تحديث: <time datetime="2026-12-14">14 ديسمبر 2026</time></p>
+    <p class="summary">رصيد دفتر مالي محلي لتسجيل الإيرادات والمصروفات والأرصدة والديون. لا ينفذ تحويلات مصرفية ولا يقدم قروضاً.</p>
+  </header>
+  <main id="main">
+    <nav aria-label="أقسام السياسة"><ul>
+      <li><a href="#local">البيانات المحلية</a></li><li><a href="#protection">القفل والتشفير</a></li><li><a href="#permissions">الأذونات</a></li><li><a href="#sharing">المشاركة</a></li><li><a href="#deletion">الاحتفاظ والحذف</a></li><li><a href="#contact">المطور والتواصل</a></li>
+    </ul></nav>
+    <section id="local">
+      <h2>ما البيانات التي يحفظها رصيد؟</h2>
+      <p>يحفظ التطبيق في مساحة تخزينه على جهازك البيانات التي تدخلها: العمليات المالية والحسابات والميزانيات والديون والمستحقات والإيصالات وأسعار الصرف وإعدادات الاستخدام. قد تتضمن السجلات أسماء أو ملاحظات تكتبها بنفسك؛ لا يقرأ التطبيق دفتر جهات اتصال جهازك.</p>
+      <p>لا يتطلب الدفتر إنشاء حساب لدى المطور. تعمل وظائفه الأساسية دون اتصال، ولا يرسل التطبيق بيانات الدفتر إلى خادم تابع للمطور. لا توجد في الإصدار الحالي إعلانات أو تحليلات استخدام أو خدمات ذكاء اصطناعي.</p>
+    </section>
+    <section id="protection">
+      <h2>الفرق بين القفل وتشفير النسخ وقاعدة البيانات</h2>
+      <div class="definitions">
+        <article><h3>قفل واجهة التطبيق</h3><p>يقيّد فتح الدفتر عند تفعيله. تتحقق خدمات النظام من المصادقة الحيوية؛ لا يتلقى رصيد صورة البصمة أو الوجه. خيارات القفل تختلف بحسب النظام والإصدار.</p></article>
+        <article><h3>تشفير النسخة الاحتياطية</h3><p>النسخة المشفرة محمية بكلمة مرور تختارها، مستقلة عن قفل الواجهة. لا توجد لدى المطور خدمة لاسترجاع كلمة النسخة أو فكها عند نسيانها.</p></article>
+        <article><h3>قاعدة الدفتر المحلية</h3><p>ليست مشفرة بالكامل بواسطة التطبيق. قفل الواجهة وتشفير النسخة الاحتياطية لا يعنيان تشفير قاعدة البيانات المحلية؛ تسري عليها أيضاً حماية نظام الجهاز.</p></article>
+      </div>
+    </section>
+    <section id="permissions">
+      <h2>الصور والملفات والأذونات</h2>
+      <ul>
+        <li><strong>المستندات والصور:</strong> يقرأ التطبيق ما تختاره من منتقي النظام لاستعادة نسخة أو إرفاق إيصال، ويكتب الملفات في الوجهة التي تختارها.</li>
+        <li><strong>التقاط الإيصالات:</strong> تُستخدم الكاميرا أو واجهة التصوير التي يتيحها النظام عندما تطلب التقاط صورة. تختلف آلية الإذن بين Android وiOS.</li>
+        <li><strong>المصادقة الحيوية:</strong> للتحقق من هويتك عند تفعيل القفل؛ يحتفظ النظام ببيانات المصادقة الحيوية ولا يشاركها مع رصيد.</li>
+        <li><strong>الإشعارات:</strong> لتذكيرك بالمستحقات عند السماح بها. يظهر نص عام في التذكير، وتوجد التفاصيل داخل الدفتر.</li>
+        <li><strong>بدء تشغيل Android:</strong> لإعادة جدولة التذكيرات المحلية بعد إعادة تشغيل الجهاز.</li>
+      </ul>
+      <p>لا يطلب الإصدار الحالي الموقع أو الميكروفون أو جهات الاتصال أو الرسائل النصية. تستطيع إدارة أذونات النظام من إعدادات جهازك؛ قد تتعطل الوظيفة المرتبطة بالإذن عند رفضه.</p>
+      <p class="muted">نسخة Android هي الحزمة المفحوصة حالياً. مصدر iOS قيد البناء والتحقق، ولا تعني هذه السياسة توفر نسخة iOS منشورة أو مختبرة.</p>
+    </section>
+    <section id="sharing">
+      <h2>النسخ والتصدير والمشاركة</h2>
+      <p>تتم المشاركة أو الحفظ خارج مساحة التطبيق باختيارك أنت. قد تختار تطبيقاً آخر أو مجلد ملفات أو خدمة سحابية؛ معالجة تلك الوجهة تخضع لسياسة مزودها.</p>
+      <p><strong>تقارير CSV وExcel والطباعة والإيصالات المصدرة ليست محمية بكلمة مرور النسخة الاحتياطية.</strong> راجع محتواها والجهة المستقبلة قبل مشاركتها. فتح إيصال في تطبيق آخر قد يمنح ذلك التطبيق إذن قراءة نسخة مؤقتة منه.</p>
+      <p>مشاركة التطبيق ترسل دعوة ورابطاً عبر التطبيق الذي تختاره. لا يبيع المطور بيانات الدفتر ولا يتلقى نسخة تلقائية منها. لا يملك المطور التحكم بالملفات التي حفظتها أو أرسلتها خارج التطبيق.</p>
+    </section>
+    <section id="deletion">
+      <h2>الاحتفاظ بالبيانات وحذفها</h2>
+      <p>تبقى بيانات الدفتر على جهازك حتى تحذفها؛ لا توجد مدة حذف تلقائي للسجلات ولا نسخة مالية محفوظة لدى المطور. يمكنك حذف السجلات من شاشاتها، أو إعادة ضبط الدفتر من الإعدادات بعد استكمال متطلبات نسخة الاسترجاع.</p>
+      <p>قد يؤدي مسح تخزين التطبيق أو إزالته إلى فقد البيانات المحلية. احتفظ بنسخة مشفرة وتحقق منها أولاً. حذف السجل أو إعادة ضبط رصيد <strong>لا يحذف</strong> النسخ أو التقارير أو الإيصالات التي حفظتها خارج التطبيق؛ احذفها من وجهاتها والتطبيقات المستقبلة حسب حاجتك.</p>
+      <p>تُنظف ملفات تجهيز تصدير المستندات المؤقتة عند اكتمال الطلب أو إلغائه. قد تبقى نسخة إيصال مؤقتة في ذاكرة التخزين المؤقت حتى ينظفها النظام أو تمسحها. لا يوجد حساب خدمة لدى المطور لحذفه، ولا يستطيع المطور حذف بيانات محلية عن بعد.</p>
+    </section>
+    <section id="website">
+      <h2>صفحة السياسة وتحديثها</h2>
+      <p>هذه الصفحة لا تتضمن نماذج لإرسال بيانات أو أدوات تحليلات أو موارد من شبكات إعلانات. عند نشرها على GitHub Pages يسجل GitHub عنوان IP للزائر لأغراض الأمان وفق <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">سياسة خصوصية GitHub</a>. بيانات زيارة صفحة السياسة تختلف عن بيانات الدفتر المالي المحلي، ولا تُرسل الصفحة محتويات دفترك إلى الاستضافة.</p>
+      <p>قد تُحدّث السياسة لتعكس تغير وظائف التطبيق؛ يظهر تاريخ آخر تحديث في أعلى الصفحة. يمكنك التواصل مع المطور بالعنوان أدناه للاستفسار عن الخصوصية أو طلب الدعم.</p>
+    </section>
+    <section id="contact">
+      <h2>المطور والتواصل</h2>
+      <p>المطور: اكرم نعمان — <bdi>Akram Noman</bdi><br>العنوان: اليمن، صنعاء.</p>
+      <p>بريد الدعم واستفسارات الخصوصية: <a href="mailto:otekit53100@gmail.com"><bdi>otekit53100@gmail.com</bdi></a>.</p>
+    </section>
+  </main>
+  <footer>سياسة خصوصية تطبيق رصيد — معرّف حزمة Android: <bdi>com.rasid.ledger</bdi>. لا توجد بيانات مالية تجريبية أو مفاتيح ضمن هذه الصفحة.</footer>
+</body>
+</html>
